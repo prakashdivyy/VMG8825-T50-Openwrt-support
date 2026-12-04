@@ -65,7 +65,7 @@ define Device/zyxel_vmg8825-t50
   #     testing (see NEXT_STEPS.md's iperf3 saga) -- nothing in
   #     DEVICE_PACKAGES actually shipped it.
   DEVICE_PACKAGES := kmod-usb3 kmod-mt7615e kmod-mt7615-firmware \
-    luci openssh-sftp-server coreutils-base64 \
+    luci luci-app-sqm openssh-sftp-server coreutils-base64 \
     kmod-usb-storage kmod-fs-ext4 kmod-fs-vfat kmod-nls-cp437 \
     kmod-nls-iso8859-1 block-mount usbutils
   # Static UBI: only a "rootfs" volume, no auto-appended "rootfs_data"
